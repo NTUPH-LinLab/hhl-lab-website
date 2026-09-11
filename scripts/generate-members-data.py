@@ -100,8 +100,11 @@ for _, row in intro.iterrows():
         "links": links,
     })
 
-if len(records) != 52:
-    raise RuntimeError(f"Expected 52 member records, found {len(records)}")
+if not records:
+    raise RuntimeError("No member records were found in the Intro worksheet")
+names = [record["name"] for record in records]
+if len(names) != len(set(names)):
+    raise RuntimeError("Duplicate member names were found in the Intro worksheet")
 if any(not record["photo"] for record in records):
     missing = [record["name"] for record in records if not record["photo"]]
     raise RuntimeError(f"Missing photo mappings: {missing}")

@@ -88,17 +88,18 @@ table { max-width: 100%; }
 .member-info span { display: inline-block; margin-left: 4px; transition: transform .2s ease; }
 .member-card:hover .member-info span, .member-info:focus span { transform: translateX(4px); }
 .member-dialog { width: min(900px, calc(100% - 32px)); max-height: min(680px, calc(100vh - 32px)); padding: 0; overflow: hidden; border: 0; border-radius: 18px; color: var(--ink); background: white; box-shadow: 0 28px 90px rgba(0,0,0,.35); }
-.member-dialog[open] { display: grid; grid-template-columns: minmax(260px, 44%) 1fr; }
+.member-dialog[open] { display: grid; grid-template-columns: minmax(260px, 44%) 1fr; grid-template-rows: minmax(0, 1fr); }
 .member-dialog::backdrop { background: rgba(12,26,32,.62); backdrop-filter: blur(3px); }
-.dialog-photo { min-height: 480px; background: #e6eef1; }
+.dialog-photo { min-height: 0; height: 100%; background: #e6eef1; }
 .dialog-photo img { width: 100%; height: 100%; object-fit: cover; }
-.dialog-content { padding: clamp(32px, 5vw, 54px); overflow-y: auto; }
+.dialog-content { min-height: 0; padding: clamp(32px, 5vw, 54px); padding-bottom: clamp(48px, 7vw, 72px); overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; }
 .dialog-content h2 { margin: 0 44px 8px 0; font: 700 clamp(1.35rem, 3vw, 2rem)/1.2 Georgia, "Noto Serif TC", serif; }
 .dialog-meta { margin: 0 0 24px; color: var(--accent); font-weight: 700; }
 .dialog-description p { margin: 0 0 1.15em; white-space: pre-line; }
 .dialog-links { display: grid; gap: 10px; margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--line); }
+.dialog-links[hidden] { display: none !important; }
 .dialog-links::before { content: "論文連結 · Thesis links"; color: var(--ink); font-weight: 800; }
-.dialog-links a { display: block; padding: 12px 14px; border-radius: 9px; color: var(--brand); background: #eef6f8; font-size: .9rem; font-weight: 650; line-height: 1.45; text-decoration: none; }
+.dialog-links a { display: block; min-width: 0; padding: 12px 14px; overflow-wrap: anywhere; border-radius: 9px; color: var(--brand); background: #eef6f8; font-size: .9rem; font-weight: 650; line-height: 1.45; text-decoration: none; }
 .dialog-links a:hover { background: #dceef3; text-decoration: underline; }
 .dialog-close { position: absolute; top: 14px; right: 14px; z-index: 2; display: grid; place-items: center; width: 38px; height: 38px; border: 0; border-radius: 50%; color: var(--ink); background: rgba(255,255,255,.9); font-size: 26px; cursor: pointer; }
 
@@ -166,7 +167,7 @@ table { max-width: 100%; }
   .member-photo { width: 108px; height: 108px; }
   .member-dialog[open] { display: block; overflow-y: auto; }
   .dialog-photo { min-height: 0; height: min(55vh, 420px); }
-  .dialog-content { padding: 28px 24px; overflow: visible; }
+  .dialog-content { min-height: auto; padding: 28px 24px 48px; overflow: visible; }
   .home-intro { grid-template-columns: 1fr; min-height: 0; padding: 40px 0 28px; }
   .home-intro h1 { font-size: clamp(1.15rem, 4.8vw, 1.45rem); }
   .home-portrait { grid-row: 1; width: 150px; height: 150px; justify-self: start; }
