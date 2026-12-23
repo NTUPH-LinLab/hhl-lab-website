@@ -32,12 +32,17 @@
     "links": []
   },
   {
-    "name": "黃映潔",
+    "name": "黃映潔 Yin-Jie Huang",
     "category": "research",
     "meta": "MSc 2026",
     "photo": "04.jpg",
-    "detail": "論文題目 Thesis title\n\n評估結核病家庭災難性負擔測量之調查工具",
-    "links": []
+    "detail": "我是黃映潔，目前是研究室的專任研究助理，研究主軸為傳染病數理模型，參與疾管署傳染病模型平台的建置，並以數理模型分析納米比亞結核病主動發現（ACF）策略。\n碩士論文為「評估結核病家庭災難性負擔測量之調查工具」，以行政資料驗證病人自述的醫療利用，比較兩種資料來源估計的災難性支出盛行率，並分析回憶期長度與所得別的回報誤差。目前也負責納米比亞病人成本調查的問卷設計。研究興趣包括傳染病數理模型、成本效果分析，以及模型證據在衛生政策上的應用。\n\nI am a full-time research assistant in the Hsien-Ho Lin Lab, focusing on mathematical modelling of infectious diseases. I work on the Taiwan CDC infectious disease modelling platform and model active case finding (ACF) strategies for tuberculosis in Namibia.\n\nMy master's thesis evaluated survey tools for measuring catastrophic costs among TB-affected households, validating self-reported healthcare utilization against administrative records and examining reporting error by recall period and income group. I also design the questionnaire for a patient cost survey in Namibia. My interests include infectious disease modelling, cost-effectiveness analysis, and the use of model-based evidence in health policy.",
+    "links": [
+      {
+        "href": "http://tdr.lib.ntu.edu.tw/jspui/handle/123456789/104630",
+        "text": "評估結核病家庭災難性負擔測量之調查工具 Assessing Survey Instruments for Measuring Household Catastrophic Total Costs Due to Tuberculosis"
+      }
+    ]
   },
   {
     "name": "翁咏聖 Yong-Sheng Wong",
